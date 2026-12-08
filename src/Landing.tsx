@@ -225,7 +225,7 @@ export default function Landing() {
         <span className="lp-brand"><span className="logo">C</span><b>Counter</b></span>
         <span className="lp-credit">
           © {new Date().getFullYear()} Counter · Designed and built by{' '}
-          <a href="https://sulosystems.com" target="_blank" rel="noopener">sulosystems.com</a>
+          <a href="https://sulosystems.com/platforms.html#counter" target="_blank" rel="noopener">Sulo Systems</a>
         </span>
       </footer>
     </div>
